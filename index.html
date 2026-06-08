@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUDGee × Final Cut AI — 10-Ad Video Package</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF6EF;
+    --warm-white: #FFFDF9;
+    --ink: #1A1410;
+    --mid: #4A3F35;
+    --fudge: #E8730A;
+    --fudge-light: #F5A04A;
+    --fudge-pale: #FEF0E0;
+    --teal: #1D6B6B;
+    --teal-light: #E4F0F0;
+    --rule: #D9CFC4;
+    --shadow: rgba(26,20,16,0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ─── COVER ─── */
+  .cover {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    background: var(--ink);
+    position: relative;
+    overflow: hidden;
+    padding: 60px 64px;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #E8730A22 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #1D6B6B18 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .cover-logo {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    line-height: 1.8;
+  }
+
+  .cover-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 0.12em;
+    text-align: right;
+    line-height: 1.8;
+  }
+
+  .cover-body {
+    padding: 40px 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--fudge);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .cover-eyebrow::before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 1px;
+    background: var(--fudge);
+  }
+
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(52px, 7vw, 96px);
+    font-weight: 900;
+    color: #FAF6EF;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  .cover-title span {
+    color: var(--fudge);
+    font-style: italic;
+  }
+
+  .cover-subtitle {
+    font-size: 18px;
+    color: #AAA;
+    font-weight: 300;
+    margin-top: 24px;
+    max-width: 480px;
+    line-height: 1.5;
+  }
+
+  .cover-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #333;
+    padding-top: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cover-from {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: #666;
+  }
+
+  .cover-from strong {
+    display: block;
+    color: #CCC;
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+
+  .cover-pill {
+    background: var(--fudge);
+    color: #fff;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    padding: 8px 20px;
+    border-radius: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ─── SECTION SHELL ─── */
+  .section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 48px;
+  }
+
+  .section-full {
+    padding: 80px 48px;
+    max-width: 100%;
+  }
+
+  .section-divider {
+    height: 1px;
+    background: var(--rule);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--fudge);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 24px;
+    height: 1px;
+    background: var(--fudge);
+  }
+
+  /* ─── BRAND SNAPSHOT ─── */
+  .snapshot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-top: 40px;
+  }
+
+  .snapshot-cell {
+    background: var(--warm-white);
+    padding: 32px 36px;
+    transition: background 0.2s;
+  }
+
+  .snapshot-cell:hover { background: var(--fudge-pale); }
+
+  .snapshot-cell .cell-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: var(--fudge);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .snapshot-cell .cell-value {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--mid);
+  }
+
+  .snapshot-cell .cell-value strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--ink);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .snapshot-cell-wide {
+    grid-column: 1 / -1;
+  }
+
+  /* ─── MARKET INTEL ─── */
+  .market-intro {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--ink);
+    max-width: 680px;
+    margin-bottom: 48px;
+    border-left: 3px solid var(--fudge);
+    padding-left: 24px;
+  }
+
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 40px 0;
+  }
+
+  .stat-card {
+    background: var(--ink);
+    color: var(--warm-white);
+    padding: 28px 28px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 80px; height: 80px;
+    background: var(--fudge);
+    opacity: 0.08;
+    border-radius: 50%;
+    transform: translate(20px, 20px);
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--fudge);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .stat-label {
+    font-size: 13px;
+    color: #AAA;
+    line-height: 1.5;
+  }
+
+  .insight-list {
+    list-style: none;
+    margin-top: 32px;
+  }
+
+  .insight-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    color: var(--mid);
+    line-height: 1.6;
+  }
+  .insight-list li::before {
+    flex-shrink: 0;
+    width: 16px;
+  }
+
+  .insight-list li::before {
+    content: '→';
+    color: var(--fudge);
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    padding-top: 2px;
+    flex-shrink: 0;
+    width: 16px;
+  }
+
+  .insight-list li strong { color: var(--ink); }
+
+  /* ─── AD CONCEPTS ─── */
+  .concepts-intro {
+    font-size: 15px;
+    color: var(--mid);
+    max-width: 620px;
+    margin-bottom: 64px;
+    line-height: 1.7;
+  }
+
+  .ad-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    margin-bottom: 2px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+
+  .ad-card:hover { border-color: var(--fudge-light); }
+
+  .ad-card-header {
+    display: grid;
+    grid-template-columns: 72px 1fr auto;
+    align-items: start;
+    gap: 0;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .ad-number {
+    background: var(--fudge);
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 100px;
+    letter-spacing: -0.02em;
+  }
+
+  .ad-number.alt { background: var(--ink); }
+
+  .ad-header-body {
+    padding: 24px 28px;
+  }
+
+  .ad-format-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.18em;
+    color: var(--fudge);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .ad-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+
+  .ad-hook {
+    font-size: 13px;
+    color: #888;
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .ad-toggle {
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--fudge);
+    font-size: 20px;
+    cursor: pointer;
+    user-select: none;
+    min-width: 60px;
+    transition: transform 0.3s;
+  }
+
+  .ad-body {
+    display: none;
+    padding: 0 28px 32px 28px;
+    border-top: 1px solid var(--rule);
+    margin-top: 0;
+    animation: slideDown 0.3s ease;
+  }
+
+  .ad-body.open { display: block; }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ad-body-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    padding-top: 28px;
+  }
+
+  .ad-body-col h4 {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: var(--fudge);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .ad-body-col p {
+    font-size: 14px;
+    color: var(--mid);
+    line-height: 1.65;
+  }
+
+  .shot-list {
+    list-style: none;
+    margin-top: 0;
+  }
+
+  .shot-list li {
+    font-size: 13px;
+    color: var(--mid);
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--rule);
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    gap: 10px;
+    line-height: 1.5;
+  }
+
+  .shot-list li:last-child { border-bottom: none; }
+
+  .shot-list li span {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--fudge);
+    padding-top: 3px;
+  }
+
+  .ad-meta-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    margin-top: 24px;
+  }
+
+  .meta-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    padding: 5px 12px;
+    border-radius: 2px;
+    text-transform: uppercase;
+  }
+
+  .meta-tag.format { background: var(--fudge-pale); color: var(--fudge); }
+  .meta-tag.platform { background: var(--teal-light); color: var(--teal); }
+  .meta-tag.product { background: #F0EDE8; color: var(--mid); }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    background: var(--ink);
+    padding: 60px 48px;
+  }
+
+  .footer-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .footer h3 span { color: var(--fudge); font-style: italic; }
+
+  .footer p {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.7;
+  }
+
+  .footer-detail {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #666;
+    line-height: 2;
+  }
+
+  .footer-detail strong {
+    color: #AAA;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .footer-rule {
+    height: 1px;
+    background: #333;
+    max-width: 900px;
+    margin: 48px auto 24px;
+  }
+
+  .footer-base {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: #555;
+  }
+
+  /* ─── NAV ─── */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250,246,239,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-brand {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: var(--mid);
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .nav-links a {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #999;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--fudge); }
+
+  /* ─── BIG QUOTE ─── */
+  .big-quote {
+    background: var(--fudge);
+    padding: 64px 48px;
+  }
+
+  .big-quote-inner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .big-quote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 3.5vw, 38px);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    font-style: italic;
+  }
+
+  .big-quote cite {
+    display: block;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.6);
+    margin-top: 20px;
+    font-style: normal;
+    text-transform: uppercase;
+  }
+
+  /* ─── PAGE HEADER ─── */
+  .page-header {
+    padding: 64px 48px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .page-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .page-header h2 em {
+    font-style: italic;
+    color: var(--fudge);
+  }
+
+  .page-header .sub {
+    font-size: 15px;
+    color: var(--mid);
+    margin-top: 16px;
+    max-width: 560px;
+    line-height: 1.6;
+  }
+
+  /* ─── OPPORTUNITY BOX ─── */
+  .opportunity {
+    background: var(--teal);
+    color: #fff;
+    padding: 36px 40px;
+    margin-top: 40px;
+  }
+
+  .opportunity .opp-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 12px;
+  }
+
+  .opportunity p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: rgba(255,255,255,0.9);
+  }
+
+  .opportunity p strong { color: #fff; }
+
+  /* animations */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 680px) {
+    .cover { padding: 40px 24px; }
+    .section, .page-header { padding: 48px 24px; }
+    .sticky-nav { padding: 10px 24px; }
+    .nav-links { display: none; }
+    .snapshot-grid { grid-template-columns: 1fr; }
+    .stats-row { grid-template-columns: 1fr; }
+    .ad-body-grid { grid-template-columns: 1fr; }
+    .footer-inner { grid-template-columns: 1fr; }
+    .footer { padding: 48px 24px; }
+    .big-quote { padding: 48px 24px; }
+    .footer-base { flex-direction: column; gap: 8px; }
+    .ad-card-header { grid-template-columns: 60px 1fr auto; }
+    .ad-number { font-size: 22px; min-height: 90px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-top">
+    <div class="cover-logo">
+      Final Cut AI<br>AI-Directed Video Production
+    </div>
+    <div class="cover-date">
+      Proposal<br>June 2026
+    </div>
+  </div>
+  <div class="cover-body">
+    <div class="cover-eyebrow">Video Campaign Package</div>
+    <div class="cover-title">
+      Ten Ads<br>for <span>FUDGee.</span>
+    </div>
+    <div class="cover-subtitle">
+      A complete AI-produced video campaign — ten distinct concepts, researched, directed, and delivered.
+    </div>
+  </div>
+  <div class="cover-bottom">
+    <div class="cover-from">
+      <strong>Prepared by Final Cut AI</strong>
+      @finalcutai · Dubai
+    </div>
+    <div class="cover-pill">10 Video Concepts</div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="sticky-nav">
+  <div class="nav-brand">FUDGee × Final Cut AI</div>
+  <div class="nav-links">
+    <a href="#brand">Brand</a>
+    <a href="#market">Market</a>
+    <a href="#concepts">Concepts</a>
+    <a href="#footer">Contact</a>
+  </div>
+</nav>
+
+<!-- BRAND SNAPSHOT -->
+<div id="brand">
+  <div class="section">
+    <div class="section-label">01 — Brand Snapshot</div>
+    <div class="page-header" style="padding:0 0 0 0;">
+      <h2>Who <em>FUDGee</em><br>really is.</h2>
+      <p class="sub">Before writing a single frame, I researched the brand, the audience, and what's working in the category. This is what I found.</p>
+    </div>
+
+    <div class="snapshot-grid fade-in">
+      <div class="snapshot-cell">
+        <div class="cell-label">The Brand</div>
+        <div class="cell-value">
+          <strong>FUDGee Kids</strong>
+          UAE-made modular play sofa and soft furniture. Part toy, part furniture, part creative system. Founded by Stacey Loftus — who pivoted from job loss during COVID to landing three offers on Shark Tank Dubai Season 3. UAE's #1 kids play sofa, with GCC-wide delivery.
+        </div>
+      </div>
+      <div class="snapshot-cell">
+        <div class="cell-label">The Audience</div>
+        <div class="cell-value">
+          <strong>Millennial Parents, UAE &amp; GCC</strong>
+          Design-conscious mothers aged 28–42. Value premium aesthetics in their homes. Want their children active and screen-free but won't compromise on how the living room looks. Respond to aspirational content that feels real.
+        </div>
+      </div>
+      <div class="snapshot-cell">
+        <div class="cell-label">Visual Identity</div>
+        <div class="cell-value">
+          <strong>Bold Colour + Minimal Interiors</strong>
+          100+ custom colour options across bouclé, velvet, corduroy and cotton. The product photographs beautifully in neutral Scandinavian-style playrooms. The brand voice balances playful energy ("pillow kingdoms", "epic forts") with premium product conviction.
+        </div>
+      </div>
+      <div class="snapshot-cell">
+        <div class="cell-label">Product Range</div>
+        <div class="cell-value">
+          <strong>Modular System, Multiple SKUs</strong>
+          Original Play Sofa, Fun Bundle (12pc), Cylinder Bundle (10pc), Blocks Bundle (8pc), Flip Pods, Rainbow Rockers, BOUJee Ball Pit, Crash Pads, Cloud Collection. Luxury Bouclé &amp; Corduroy editions. Each piece configures into slides, forts, ships, stages.
+        </div>
+      </div>
+      <div class="snapshot-cell snapshot-cell-wide">
+        <div class="cell-label">Brand Credibility</div>
+        <div class="cell-value">Three Shark Tank Dubai offers. Featured by top UAE interior designer Kate Kerdi. Stocked on Mumzworld. 12K+ Instagram followers. 5-star reviews across the range. UAE-certified foam. Never vacuum-sealed — arrives full and ready. Custom-made per order.</div>
+      </div>
+    </div>
+
+    <div class="opportunity fade-in">
+      <div class="opp-label">The Creative Opportunity</div>
+      <p>FUDGee's existing social content underutilises the product's visual drama. The builds kids create — pirate ships, igloo forts, volcanic slides — are cinematic. <strong>Nobody is shooting FUDGee the way it deserves to be shot.</strong> AI-produced content can unlock high-end editorial quality at the pace the brand needs, without a studio budget.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- MARKET INTEL -->
+<div id="market">
+  <div class="section">
+    <div class="section-label">02 — Market Intelligence</div>
+    <div class="market-intro fade-in">
+      "UGC-style ads are pulling 3× higher click-through rates than traditional brand creative in 2025 — but the winners aren't accidental. They're strategically engineered to look spontaneous."
+    </div>
+
+    <div class="stats-row fade-in">
+      <div class="stat-card">
+        <div class="stat-num">3×</div>
+        <div class="stat-label">Higher CTR for UGC-style ads vs. traditional brand video in 2025</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">30%</div>
+        <div class="stat-label">Average drop in conversion cost when brands go authentic over polished</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2.5×</div>
+        <div class="stat-label">Longer watch time on UGC content vs. produced brand video</div>
+      </div>
+    </div>
+
+    <ul class="insight-list fade-in">
+      <li><strong>Short-form Reels dominate.</strong> 70%+ of top-performing Meta ads are now short-form video. The hook must land in the first 1.5 seconds or the scroll wins.</li>
+      <li><strong>The best "UGC" is not accidental.</strong> Brands winning in 2025 put serious strategy behind content that only looks spontaneous. The format, hook, and CTA are all engineered.</li>
+      <li><strong>Problem-solution narrative converts.</strong> Start with a relatable parenting frustration, introduce FUDGee as the unexpected hero. Drives higher purchase intent than generic testimonials.</li>
+      <li><strong>4:5 vertical video outperforms.</strong> Paired with bold captions and on-screen text in the first second — Meta's algorithm favours ads that look like organic Reels content.</li>
+      <li><strong>Q4 is the money window.</strong> Play couch search volume spikes sharply in the holiday quarter. Campaigns built now are ready to capitalise on that peak.</li>
+      <li><strong>Kids category craves aspiration.</strong> The UAE audience responds to premium aesthetics. Showing FUDGee in a beautifully designed space — not a generic white living room — signals brand quality instantly.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="big-quote">
+  <div class="big-quote-inner">
+    <blockquote>"The living room is the last frontier of children's imagination. FUDGee turns it into a kingdom."</blockquote>
+    <cite>Creative Direction — Final Cut AI</cite>
+  </div>
+</div>
+
+<!-- AD CONCEPTS -->
+<div id="concepts">
+  <div class="section">
+    <div class="section-label">03 — The Ten Concepts</div>
+    <div class="page-header" style="padding: 0 0 0 0; margin-bottom: 8px;">
+      <h2>Ten ads.<br><em>Ten different stories.</em></h2>
+    </div>
+    <p class="concepts-intro fade-in">Each concept targets a distinct audience moment, emotion, or platform behaviour. Together they give FUDGee complete coverage — from cold traffic hooks to warm retargeting to seasonal conversion pushes. Click any card to expand the full concept.</p>
+  </div>
+
+  <div class="section" style="padding-top: 0;">
+
+    <!-- AD 1 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number">01</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 15 sec · Reel</div>
+          <div class="ad-title">The Living Room Kingdom</div>
+          <div class="ad-hook">"My son built a pirate ship this morning. It's still there."</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One locked wide shot. A huge FUDGee fort fills a beautifully lit living room — no children visible. The camera holds. After a few seconds, a small child wanders into frame, ducks inside the opening, and disappears. Muffled laughter. Text super fades in. That's it. The product sells itself.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked wide: large FUDGee fort in a warm living room. Child wanders in, ducks inside, disappears. Hold on the fort. Text fades in: "My son built a pirate ship this morning. It's still there." Logo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 15 Sec</span>
+          <span class="meta-tag platform">Instagram · Facebook</span>
+          <span class="meta-tag product">Original Play Sofa</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 2 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number alt">02</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">2 Shots · 15 sec · Reel</div>
+          <div class="ad-title">The Screen-Time Trap</div>
+          <div class="ad-hook">"I tried everything. Then I tried FUDGee."</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>Two shots, one cut. Before and after. Every parent recognises the first image instantly. The second image is what they want. No voiceover needed — the contrast does everything.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Child slouched on a sofa, face lit blue by a tablet. Blank expression. Still. 6 sec.</li>
+              <li><span>S2</span> Same child standing on top of a FUDGee ramp, arms out, laughing. Text: "Screen-free play that actually lasts." Logo + CTA. 9 sec.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">2 Shots · 15 Sec</span>
+          <span class="meta-tag platform">Instagram · Facebook</span>
+          <span class="meta-tag product">Fun Bundle</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 3 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number">03</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 15 sec · Reel</div>
+          <div class="ad-title">The Designer's Choice</div>
+          <div class="ad-hook">For parents who won't compromise on how their home looks.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One locked architectural wide. The FUDGee bouclé set is styled as furniture in a minimal UAE interior — it looks like it belongs there. A toddler runs in and immediately starts pulling it apart to build. The room stays beautiful. The point is made without a single word.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked wide: pristine minimal room, bouclé FUDGee as sofa. Toddler runs in, starts building. Camera holds. Text fades in: "Finally. Kids' furniture that looks like it belongs." Logo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 15 Sec</span>
+          <span class="meta-tag platform">Instagram · Stories</span>
+          <span class="meta-tag product">Luxury Bouclé Edition</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 4 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number alt">04</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 15 sec · Reel</div>
+          <div class="ad-title">One Hundred Ways</div>
+          <div class="ad-hook">A new build every day. For years.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One wide shot, camera locked, child mid-build surrounded by pieces. Text overlays cycle through build names while the child works. The modular value proposition expressed in a single held shot — no cuts needed.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked wide: child surrounded by FUDGee pieces, fully absorbed in building. Text cycles over the shot: "Fort. Slide. Ship. Stage. Igloo. Ramp." Ends: "One FUDGee. Infinite builds." Logo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 15 Sec</span>
+          <span class="meta-tag platform">Facebook · Instagram</span>
+          <span class="meta-tag product">Full Range</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 5 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number">05</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">2 Shots · 20 sec · Reel</div>
+          <div class="ad-title">The Honest Review</div>
+          <div class="ad-hook">"I wasn't sure. Now I order one for every baby shower."</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>A UAE mum talks directly to camera — honest, warm, no script feel. She admits her initial scepticism and lands her payoff. One cut to her child playing. That's the whole ad. Authentic and believable.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Mum direct-to-camera, natural home setting. Full testimonial: hook, doubt, payoff, CTA. 14 sec.</li>
+              <li><span>S2</span> Child playing on a FUDGee build, laughing, completely absorbed. Text: website + CTA. 6 sec.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">2 Shots · 20 Sec</span>
+          <span class="meta-tag platform">Instagram · Facebook</span>
+          <span class="meta-tag product">Original Bundle</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 6 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number alt">06</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">2 Shots · 15 sec · Reel</div>
+          <div class="ad-title">The Gift That Keeps Going</div>
+          <div class="ad-hook">Three years later, they're still playing with it.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>Two shots separated by a time-jump caption. A toddler's first encounter with a FUDGee set. Then the same child, older, with the same set reconfigured into something bigger and more complex. Time passing. The product lasting. Perfect for Eid and birthday gifting campaigns.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Young toddler seeing FUDGee pieces for the first time — wide-eyed, pulling them apart excitedly. 7 sec.</li>
+              <li><span>S2</span> Same child, visibly older, inside a large confident build. Caption: "Two years later." Text: "The gift they'll still be talking about at 8." Logo + CTA. 8 sec.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">2 Shots · 15 Sec</span>
+          <span class="meta-tag platform">Instagram · Stories</span>
+          <span class="meta-tag product">Fun / Circle Bundle</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 7 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number">07</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 15 sec · Reel</div>
+          <div class="ad-title">Make It Yours</div>
+          <div class="ad-hook">100 colours. One living room. Yours.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One locked wide shot of a perfectly styled room — FUDGee bouclé set as the hero piece. No children, no action. Just beautiful product in a beautiful space. Text overlays do the talking. For the parent who's been saying no to kids' furniture because it's ugly.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked wide: sage green bouclé FUDGee in a warm minimal living room. No movement. Text cycles: "100+ colours." "Fully customisable." "UAE-made." "Finally, kids' furniture you actually want in your home." CTA.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 15 Sec</span>
+          <span class="meta-tag platform">Instagram · Pinterest</span>
+          <span class="meta-tag product">Luxury Bouclé / All Variants</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 8 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number alt">08</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 15 sec · Reel</div>
+          <div class="ad-title">The Double Trouble</div>
+          <div class="ad-hook">Two kids. One FUDGee. Zero arguments (almost).</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One wide shot. Two parents on the sofa with coffee, completely unbothered. In the foreground, a large FUDGee fort. Muffled voices and laughter from inside — two pairs of feet visible at the base. The humour and the product message land simultaneously, no edit required.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked wide: parents relaxed on sofa with coffee, large FUDGee fort in foreground. Two pairs of child feet visible. Muffled laughter throughout. Text: "Two kids. One FUDGee. Zero arguments (almost)." Logo + CTA.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 15 Sec</span>
+          <span class="meta-tag platform">Facebook · Instagram</span>
+          <span class="meta-tag product">Double Trouble Bundle</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 9 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number">09</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">2 Shots · 15 sec · Reel</div>
+          <div class="ad-title">As Seen on Shark Tank Dubai</div>
+          <div class="ad-hook">Three offers. Because they all knew.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>The trust-builder for warm audiences. Opens cold on the Shark Tank fact — text only, black card, maximum impact. Then a single cinematic product shot with review quotes cycling over it. The credibility is the content. No children needed, no action required.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Black card, white text cold open: "She pitched a kids' sofa on Shark Tank Dubai. Walked out with three offers." 6 sec.</li>
+              <li><span>S2</span> Premium cinematic product shot — FUDGee in a beautiful room. Review quotes cycle as text overlays. "UAE-Made. GCC-Loved." Logo + CTA. 9 sec.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">2 Shots · 15 Sec</span>
+          <span class="meta-tag platform">Facebook · Instagram</span>
+          <span class="meta-tag product">Brand / Retargeting</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 10 -->
+    <div class="ad-card fade-in">
+      <div class="ad-card-header" onclick="toggle(this)">
+        <div class="ad-number alt">10</div>
+        <div class="ad-header-body">
+          <div class="ad-format-tag">1 Shot · 20 sec · Reel</div>
+          <div class="ad-title">Bedtime in the Fort</div>
+          <div class="ad-hook">The best thing about FUDGee? They never want to leave.</div>
+        </div>
+        <div class="ad-toggle">+</div>
+      </div>
+      <div class="ad-body">
+        <div class="ad-body-grid">
+          <div class="ad-body-col">
+            <h4>The Story</h4>
+            <p>One locked shot from a doorway. A child asleep inside a FUDGee fort, evening light, pieces arranged around them like a nest. The camera holds for the full duration. A parent's hand reaches in to the frame, pauses, then quietly withdraws — they're not moving them. Text fades in slowly. The ad that gets saved.</p>
+          </div>
+          <div class="ad-body-col">
+            <h4>Shot List</h4>
+            <ul class="shot-list">
+              <li><span>S1</span> Locked POV from doorway: child asleep inside FUDGee fort, soft warm light. A hand reaches in, pauses, withdraws. Hold on the fort. Text fades: "Some nights you just let them stay." FUDGee logo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-meta-row">
+          <span class="meta-tag format">1 Shot · 20 Sec</span>
+          <span class="meta-tag platform">Instagram · Awareness</span>
+          <span class="meta-tag product">Brand Campaign</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer" class="footer">
+  <div class="footer-inner">
+    <div>
+      <h3>Ready to <span>build</span><br>something great?</h3>
+      <p>Ten concepts. One campaign. All produced with precision AI direction and editorial-grade creative thinking. Let's talk production timeline.</p>
+    </div>
+    <div>
+      <div class="footer-detail">
+        <strong>Director</strong>
+        Final Cut AI
+      </div>
+      <div class="footer-detail" style="margin-top:20px;">
+        <strong>Deliverable</strong>
+        10 × AI-produced video ads<br>
+        Fully directed, shot-listed, and produced
+      </div>
+      <div class="footer-detail" style="margin-top:20px;">
+        <strong>Formats</strong>
+        9:16 Reels · 4:5 Feed · 1:1 Square<br>
+        All Meta placements covered
+      </div>
+      <div class="footer-detail" style="margin-top:20px;">
+        <strong>Instagram</strong>
+        @finalcutai
+      </div>
+    </div>
+  </div>
+  <div class="footer-rule"></div>
+  <div class="footer-base">
+    <span>© 2026 Final Cut AI</span>
+    <span>Confidential — Prepared for FUDGee Kids</span>
+  </div>
+</div>
+
+<script>
+  function toggle(header) {
+    const card = header.closest('.ad-card');
+    const body = card.querySelector('.ad-body');
+    const toggle = header.querySelector('.ad-toggle');
+    const isOpen = body.classList.contains('open');
+
+    // Close all
+    document.querySelectorAll('.ad-body').forEach(b => b.classList.remove('open'));
+    document.querySelectorAll('.ad-toggle').forEach(t => {
+      t.textContent = '+';
+      t.style.transform = 'rotate(0deg)';
+    });
+
+    if (!isOpen) {
+      body.classList.add('open');
+      toggle.textContent = '×';
+      toggle.style.transform = 'rotate(90deg)';
+    }
+  }
+
+  // Fade-in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
